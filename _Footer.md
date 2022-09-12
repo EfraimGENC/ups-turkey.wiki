@@ -1,1 +1,1 @@
-test
+[Repo](https://github.com/EfraimGENC/ups-turkey/) | [Releases](https://github.com/EfraimGENC/ups-turkey/releases) | [PyPI](https://pypi.org/project/ups-turkey/)
